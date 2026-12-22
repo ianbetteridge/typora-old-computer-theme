@@ -32,7 +32,6 @@ Theme folder locations:
 
 - Linux: `~/.config/Typora/themes/`
 - Linux (Flatpak): `~/.var/app/io.typora.Typora/config/Typora/themes/`
-- Linux (Snap): `~/snap/typora/current/.config/Typora/themes/`
 - macOS: `~/Library/Application Support/abnerworks.Typora/themes/`
 - Windows: `%APPDATA%\Typora\themes\`
 
