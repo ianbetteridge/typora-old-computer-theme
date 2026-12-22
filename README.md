@@ -31,8 +31,13 @@ under Preferences → Appearance (or the Themes menu).
 Theme folder locations:
 
 - Linux: `~/.config/Typora/themes/`
+- Linux (Flatpak): `~/.var/app/io.typora.Typora/config/Typora/themes/`
+- Linux (Snap): `~/snap/typora/current/.config/Typora/themes/`
 - macOS: `~/Library/Application Support/abnerworks.Typora/themes/`
 - Windows: `%APPDATA%\Typora\themes\`
+
+On any platform, Preferences → Appearance → Open Theme Folder opens the
+right folder for your install, which is the safest way to find it.
 
 Typora lists the themes as "Old Computer Green", "Old Computer Amber",
 and so on.
